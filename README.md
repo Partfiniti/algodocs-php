@@ -8,7 +8,7 @@ Please visit [AlgoDocs API Documentation](https://api.algodocs.com/) for a detai
 
 ## Installation
 
-This library requires guzzle 7 or 8, and the PHP version they need.
+This library requires guzzle 7 (PHP 7.2.5 or newer) or guzzle 8 (PHP 7.4 or newer).
 
 **Using Composer**:
 
